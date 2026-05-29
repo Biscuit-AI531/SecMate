@@ -1,0 +1,16 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: secmate
+
+claude:
+  api:
+    url: http://localhost:8080
+    timeout: 300000  # 5分钟超时
+
+logging:
+  level:
+    org.example: DEBUG
+    org.springframework.web.client.RestTemplate: DEBUG
